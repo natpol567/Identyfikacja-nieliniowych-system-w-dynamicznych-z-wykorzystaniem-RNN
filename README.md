@@ -1,1 +1,1 @@
-# Identyfikacja-nieliniowych-system-w-dynamicznych-z-wykorzystaniem-RNN
+# Identyfikacja-nieliniowych-systemow-dynamicznych-z-wykorzystaniem-RNN
